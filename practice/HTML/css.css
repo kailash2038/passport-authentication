@@ -1,0 +1,70 @@
+header {
+    text-align: left;
+    background-color: black;
+    padding: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    background-color: cadetblue;
+    padding: auto;
+}
+
+
+
+ul {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+main {
+    text-align: center;
+    background-color: rgb(217, 235, 235);
+
+
+}
+
+footer {
+    text-align: center;
+    background-color: beige;
+
+}
+
+* {
+    margin: 10px;
+}
+
+a:active {
+    background-color: brown;
+}
+
+div {
+    text-align: center;
+}
+
+.shoe div img {
+    height: 200px;
+    width: 180px;
+
+}
+
+.shoe div {
+    border-width: 2px;
+    border-style: solid;
+    height: 300px;
+    width: 200px;
+}
+
+.shoe {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
